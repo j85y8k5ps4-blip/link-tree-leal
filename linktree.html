@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>leallscalez</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0c0d10;
+    --panel: #16181d;
+    --line: #26292f;
+    --text: #f2f0e9;
+    --dim: #8b8d94;
+    --acid: #d4ff3d;
+  }
+
+  body {
+    background: var(--bg);
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(212,255,61,0.08), transparent 40%),
+      radial-gradient(circle at 85% 100%, rgba(212,255,61,0.05), transparent 45%);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    padding: 56px 20px 40px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+
+  .avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--acid), #7fae1f);
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    color: #0c0d10;
+  }
+
+  .handle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+  }
+
+  .tagline {
+    color: var(--dim);
+    font-size: 13px;
+    margin-top: 6px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-decoration: none;
+    color: var(--text);
+    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    overflow: hidden;
+  }
+
+  .link:hover {
+    transform: translateY(-2px);
+    border-color: var(--acid);
+    background: #191b20;
+  }
+
+  .link:active {
+    transform: translateY(0);
+  }
+
+  .link:focus-visible {
+    outline: 2px solid var(--acid);
+    outline-offset: 2px;
+  }
+
+  .icon {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0c0d10;
+    border: 1px solid var(--line);
+  }
+
+  .icon svg { width: 19px; height: 19px; }
+
+  .label {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .platform {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .value {
+    font-size: 12.5px;
+    color: var(--dim);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .arrow {
+    color: var(--dim);
+    font-size: 18px;
+    flex-shrink: 0;
+    transition: color 0.15s ease, transform 0.15s ease;
+  }
+
+  .link:hover .arrow {
+    color: var(--acid);
+    transform: translateX(2px);
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 34px;
+    color: #4b4d54;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="avatar">L</div>
+      <div class="handle">@leallscalez</div>
+      <div class="tagline">All my links, one tap away</div>
+    </div>
+
+    <div class="links">
+      <a class="link" href="https://youtube.com/@Lealdinhooo19" target="_blank" rel="noopener">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.5V8.5L15.8 12l-6.2 3.5Z"/></svg>
+        </div>
+        <div class="label">
+          <div class="platform">YouTube</div>
+          <div class="value">Lealdinhooo19</div>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+
+      <a class="link" href="https://instagram.com/leallscalez" target="_blank" rel="noopener">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="#E1306C" stroke="none"/></svg>
+        </div>
+        <div class="label">
+          <div class="platform">Instagram</div>
+          <div class="value">leallscalez</div>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+
+      <a class="link" href="https://tiktok.com/@leaall" target="_blank" rel="noopener">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="#f2f0e9"><path d="M16.6 5.8a4.6 4.6 0 0 1-3.8-4.4h-3.3v14.6a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V10a6 6 0 1 0 5.2 6V9.5a7.9 7.9 0 0 0 3.8 1V7.2a4.6 4.6 0 0 1-2.7-1.4Z"/></svg>
+        </div>
+        <div class="label">
+          <div class="platform">TikTok</div>
+          <div class="value">leaall</div>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+
+      <a class="link" href="mailto:paposalvador0101@gmail.com">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d4ff3d" stroke-width="2"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5 12 13l9-6.5"/></svg>
+        </div>
+        <div class="label">
+          <div class="platform">Email</div>
+          <div class="value">paposalvador0101@gmail.com</div>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+
+      <a class="link" href="tel:+639623741063">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d4ff3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 2 6a2 2 0 0 1 2-2Z"/></svg>
+        </div>
+        <div class="label">
+          <div class="platform">Phone</div>
+          <div class="value">+63 962 374 1063</div>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+    </div>
+
+    <footer>leallscalez · all platforms</footer>
+  </div>
+</body>
+</html>
